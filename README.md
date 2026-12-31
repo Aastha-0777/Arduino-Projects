@@ -22,6 +22,7 @@ Royal Technosoft.
 | 11 | [Fire Alarm System](./11-Fire-Alarm-System) | UNO R4 Minima | Flame sensor triggers an LED, buzzer, and LCD alert |
 | 12 | [Secret Knock Door Lock](./12-Secret-Knock-Lock) | UNO R4 Minima | Opens only when the correct knock pattern is detected |
 | 13 | [IR Simon Says](./13-IR-Simon-Says) | UNO R4 Minima | Memory game played with an IR remote, with a growing number sequence |
+| 14 | [Room Guard](./14-Room-Guard) | UNO R4 Minima | Room alarm with a tilt sensor, buzzer, and LED alert |
 
 More projects added as I build them.
 
